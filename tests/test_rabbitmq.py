@@ -1,9 +1,6 @@
 import dramatiq
-import time
 
-
-def current_millis():
-    return int(time.time() * 1000)
+from dramatiq.common import current_millis
 
 
 def test_rabbitmq_actors_can_be_sent_messages(rabbitmq_broker, rabbitmq_random_queue, rabbitmq_worker):
