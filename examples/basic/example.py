@@ -3,13 +3,8 @@ import dramatiq
 import logging
 import random
 import sys
-import time
-
-from dramatiq.brokers.redis import RedisBroker
 
 logger = logging.getLogger("example")
-broker = RedisBroker()
-dramatiq.set_broker(broker)
 
 
 @dramatiq.actor
